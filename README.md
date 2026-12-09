@@ -10,6 +10,7 @@ Material técnico da Sanick Equipamentos de Precisão para a calha vibratória L
 |---|---|
 | [Simulador de dosagem](https://sanickequipamentos.github.io/linear2026-dosagem/) (`index.html`) | Simula o tempo de uma dosagem: peso alvo, velocidade rápida, ponto de desaceleração e velocidade fina, em degrau ou em rampa. |
 | [`proposta_calha_LINEAR2026_150x60x510.pdf`](proposta_calha_LINEAR2026_150x60x510.pdf) | Proposta técnica: configuração, vazão estimada por velocidade, requisito de 10 kg em 25 s, condições de validade e plano de validação. |
+| [`ensaios_LINEAR2026.xlsx`](ensaios_LINEAR2026.xlsx) | Planilha de ensaios: **Ensaios-dosador** (vazão por velocidade e esvaziamento da calha, 27/11/2026), **Resumo-dosador** (média, desvio, CV e tempo para dosar) e **Moinho** (repetibilidade e deriva no teste tempo ligado com polímero granulado, 04 a 09/12/2026). |
 
 ## Como usar o simulador
 
